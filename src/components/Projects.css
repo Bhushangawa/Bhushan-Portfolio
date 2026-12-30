@@ -1,0 +1,149 @@
+
+.projects-section {
+  padding: 100px 9%;
+  background: #0b0815;
+  color: white;
+}
+
+.projects-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.projects-heading > p {
+  color: #b56aff;
+  letter-spacing: 4px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.projects-heading h2 {
+  font-size: 45px;
+  margin: 15px 0;
+  color: white;
+}
+
+.projects-heading h2 span {
+  color: #a855f7;
+}
+
+.projects-heading h3 {
+  color: #aaa5b8;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 750px);
+  justify-content: center;
+}
+
+.project-card {
+  padding: 35px;
+  background: #151020;
+  border: 1px solid #35204d;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: #a855f7;
+  box-shadow: 0 0 30px #9333ea30;
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.project-icon {
+  font-size: 40px;
+}
+
+.project-label {
+  color: #c084fc;
+  font-size: 11px;
+  letter-spacing: 2px;
+  border: 1px solid #583078;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+.project-card h3 {
+  color: white;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.project-card h4 {
+  color: #c084fc;
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.project-card p {
+  color: #aaa5b8;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.project-role {
+  color: #d9baff;
+  line-height: 2;
+  margin-bottom: 20px;
+}
+
+.project-role strong {
+  color: white;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.project-tech span {
+  background: #28183b;
+  color: #d9baff;
+  border: 1px solid #583078;
+  padding: 9px 15px;
+  border-radius: 25px;
+  font-size: 13px;
+}
+
+.project-link {
+  display: inline-block;
+  background: linear-gradient(120deg, #7928ca, #b45aff);
+  padding: 13px 25px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.project-link:hover {
+  box-shadow: 0 0 22px #a855f7;
+  color: white;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 700px) {
+  .projects-section {
+    padding: 70px 6%;
+  }
+
+  .projects-heading h2 {
+    font-size: 35px;
+  }
+
+  .project-card {
+    padding: 22px;
+  }
+}
